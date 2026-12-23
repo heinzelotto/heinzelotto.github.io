@@ -786,8 +786,13 @@ likely is the conclusion?** That prompt is the whole elicitation
 procedure. Formally the number is the unconditional in-force rate of the
 rule (how often this kind of inference actually carries), a property of
 the rule itself, independent of whether its premises happen to be true.
-The two readings coincide numerically by construction, so you can elicit
-with the conditional prompt and reason with either picture.
+
+The solved conclusion usually reads higher than the strength. A 0.8 line
+from a sure premise carries in 80 of 100 cases; in the other 20 the line
+says nothing and the solve gives the conclusion even odds, so with nothing
+else on the map the conclusion reads 0.90 (`solve_map.py`, 2026-12-22).
+Answer the prompt with how often the step carries, and let the solve fill
+in the rest.
 
 Practical consequences:
 
@@ -1887,7 +1892,7 @@ what makes the map solve nicely. The discipline that keeps this honest
    argument (or the rubric), and it should be recorded, not tuned away.
 3. **Mark provenance.** Every rubric-derived number carries `?`. A bare
    number is reserved for values the source states as a credence or
-   probability ("ten to twenty-five percent extinction odds"). A number
+   probability ("somewhere between 10 and 25 percent"). A number
    the speaker relays from a named source and endorses is stated too, so
    it stays bare as the line's strength, read as the carried lower bound,
    and the speaker's trust in the source goes on the floor of the
